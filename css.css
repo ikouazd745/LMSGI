@@ -1,0 +1,9 @@
+.gallery-item {
+  border: 1px solid #ccc;
+  width: 180px;
+}
+.header {
+background-image: url("https://infimg.com/bimg/2016/11/imagenes-gratis-sin-copyright.jpg"); /* Dale una altura visible, por ejemplo 300px */
+    background-size: cover; /* Hace que la imagen cubra todo el espacio sin deformarse */
+    background-position: center; /* Centra la imagen */
+}
